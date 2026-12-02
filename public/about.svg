@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+<ellipse cx="240" cy="315" rx="190" ry="20" fill="#8B5CF6" opacity=".12"/>
+<circle cx="245" cy="165" r="135" fill="#8B5CF6" opacity=".12"/>
+<rect x="45" y="72" width="112" height="76" rx="13" fill="#29266F" stroke="#8B5CF6" stroke-width="3"/>
+<path d="M78 111l15-15m-15 15 15 15m34-30-15 30" stroke="#22D3EE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="340" y="60" width="92" height="62" rx="12" fill="#29266F" stroke="#22D3EE" stroke-width="3"/>
+<text x="363" y="100" font-family="Arial" font-size="27" font-weight="bold" fill="#FACC15">JS</text>
+<path d="M95 285v-54m0 21c-24-4-30-23-22-36 20 0 29 13 22 36zm0-13c22-20 38-12 39 2-11 18-28 16-39-2z" fill="#22D3EE"/>
+<path d="M75 285h42l-7 28H82z" fill="#8B5CF6"/>
+<path d="M180 180c0-43 26-70 62-70s62 27 62 70v26H180z" fill="#25214D"/>
+<circle cx="242" cy="164" r="49" fill="#F6B89B"/>
+<path d="M194 155c-3-43 24-70 62-65 31 4 48 26 42 61-17-8-28-21-34-33-14 20-38 31-70 37z" fill="#25214D"/>
+<circle cx="225" cy="166" r="4" fill="#25214D"/><circle cx="258" cy="166" r="4" fill="#25214D"/>
+<path d="M229 187q14 12 28 0" stroke="#A64F65" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M178 235q10-28 40-28h48q31 0 42 28l17 64H160z" fill="#8B5CF6"/>
+<path d="M206 214l36 27 36-27" stroke="#C4B5FD" stroke-width="5" stroke-linecap="round"/>
+<rect x="147" y="257" width="192" height="100" rx="10" fill="#22D3EE"/>
+<rect x="158" y="267" width="170" height="77" rx="6" fill="#17194E"/>
+<path d="M179 289h100m-100 15h72m-72 15h90" stroke="#A78BFA" stroke-width="5" stroke-linecap="round"/>
+<path d="M130 357h228l-17 10H147z" fill="#A5B4FC"/>
+</svg>
